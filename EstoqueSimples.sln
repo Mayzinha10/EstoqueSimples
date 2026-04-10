@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EstoqueSimples", "EstoqueSimples\EstoqueSimples.csproj", "{86236AC0-3F7C-4373-8EE7-D69A4CB9DB0B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{86236AC0-3F7C-4373-8EE7-D69A4CB9DB0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86236AC0-3F7C-4373-8EE7-D69A4CB9DB0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86236AC0-3F7C-4373-8EE7-D69A4CB9DB0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86236AC0-3F7C-4373-8EE7-D69A4CB9DB0B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5670B7A6-5467-434F-BF3A-F5CA891FC1FA}
+	EndGlobalSection
+EndGlobal
